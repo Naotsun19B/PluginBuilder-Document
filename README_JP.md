@@ -1,4 +1,4 @@
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.8-0e1128?logo=unrealengine&logoColor=white)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.9-0e1128?logo=unrealengine&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![License: Fab Standard License (Fab EULA)](https://img.shields.io/badge/License-Fab%20Standard%20License%20%28Fab%20EULA%29-blue)](https://www.fab.com/eula)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Naotsun_UE?style=social)](https://twitter.com/Naotsun_UE)
@@ -26,7 +26,7 @@
 
 ## 動作環境
 
-対象バージョン : UE4.27 ～ 5.8    
+対象バージョン : UE4.27 ～ 5.9    
 対象プラットフォーム : Windows  
 
 ## インストール
@@ -44,24 +44,32 @@
 ![TargetPlatforms](https://github.com/Naotsun19B/PluginBuilder-Document/assets/51815450/5f4f654d-b5a9-45cc-bf3e-42564fa0dcf4)
 ![BuildTargets](https://github.com/Naotsun19B/PluginBuilder-Document/assets/51815450/1052c6f7-54ae-4cbf-8370-18009459e7e0)
 
-| **項目**               | **項目**                                | **説明**                                                                                                                                                                     |
-|----------------------|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Build Plugin         |                                       | 設定されたビルド構成に基づいてプラグインをビルドおよびパッケージ化します。                                                                                                                                      |
-| Build Configurations | Engine Versions                       | プラグインをビルドするエンジンのバージョンを指定します。                                                                                                                                               |
-|                      | No Host Platform                      | ホスト上でエディタープラットフォームのコンパイルを禁止するかどうか。                                                                                                                                         |
-|                      | Host Platforms                        | プラグインを構築するホストプラットフォームを指定します。                                                                                                                                               |
-|                      | Target Platforms                      | プラグインをビルドするプラットフォームを指定します。                                                                                                                                                 |
-|                      | Rocket                                | Rocket.txt を使用しない古いバージョンを処理するかどうか。                                                                                                                                         |
-|                      | Create Sub Folder                     | 出力されるプラグインのフォルダにサブフォルダを作成するかどうか。                                                                                                                                           |
-|                      | Strict Includes                       | プラグインコードのヘッダーインクルードを厳密に判断するかどうか。                                                                                                                                           |
-|                      | Unversioned                           | ビルドするエンジンのバージョンを.upluginに埋め込むかどうか。                                                                                                                                         |
-|                      | Zip Up                                | ビルド後に必要なファイルのみを含む zip ファイルを作成するかどうか。                                                                                                                                       |
-|                      | Output All Zip Files To Single Folder | zip ファイルを1つのフォルダに入れるかどうか。<br/>false の場合、zip ファイルごとにエンジンごとのフォルダが使用されます。                                                                                                     |
-|                      | Keep Binaries Folder                  | zip フォルダにバイナリフォルダを保存するかどうか。<br/>マーケットプレイスへ提出する場合はバイナリフォルダを含めないようにしてください。                                                                                                   |
-|                      | Keep .uplugin Properties              | UATから出力する際に削除された.upluginのプロパティを出力後も保持するかどうか。<br/>UATで削除するプロパティの例: IsBetaVersion, IsExperimentalVersion, EnabledByDefault, など。<br/>マーケットプレイスへの提出する場合はUATから出力されたものを使用してください。 |
-|                      | Compression Level                     | ビルドしたプラグインをzipファイルに圧縮する際の圧縮率。                                                                                                                                              |
-| Build Targets        |                                       | ビルドするプラグインを選択します。                                                                                                                                                          |
-| Build Settings       |                                       | PluginBuilderの設定を開きます。                                                                                                                                                     |
+| **項目**                      | **項目**                                 | **説明**                                                                                                                                                                     |
+|-----------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Run All Steps               |                                        | 設定されたビルド構成に基づいて、ビルド・zip 化・アップロードの全工程を実行します。                                                                                                                                   |
+| Individual Steps            | Build Plugin Only                      | zip 作成やクラウドアップロードを行わず、ビルド工程のみを実行します。                                                                                                                                         |
+|                             | Zip Plugin Only                        | 再ビルドやアップロードを行わず、既存のビルド出力から zip ファイルを作成します。                                                                                                                                   |
+|                             | Upload to Cloud                        | PackagedPlugins フォルダにある既存の zip ファイルをクラウドストレージへアップロードします。                                                                                                                      |
+| Build Configuration         | Engine Versions                        | プラグインをビルドするエンジンのバージョンを指定します。                                                                                                                                               |
+|                             | No Host Platform                       | ホスト上でエディタープラットフォームのコンパイルを禁止するかどうか。                                                                                                                                         |
+|                             | Host Platforms                         | プラグインを構築するホストプラットフォームを指定します。                                                                                                                                               |
+|                             | Target Platforms                       | プラグインをビルドするプラットフォームを指定します。                                                                                                                                                 |
+|                             | Rocket                                 | Rocket.txt を使用しない古いバージョンを処理するかどうか。                                                                                                                                         |
+|                             | Create Sub Folder                      | 出力されるプラグインのフォルダにサブフォルダを作成するかどうか。                                                                                                                                           |
+|                             | Strict Includes                        | プラグインコードのヘッダーインクルードを厳密に判断するかどうか。                                                                                                                                           |
+|                             | Unversioned                            | ビルドするエンジンのバージョンを.upluginに埋め込むかどうか。                                                                                                                                         |
+| Build Target                |                                        | ビルドするプラグインを選択します。                                                                                                                                                          |
+| Zip Up Configuration        | Zip Up                                 | ビルド後に必要なファイルのみを含む zip ファイルを作成するかどうか。                                                                                                                                       |
+|                             | Output All Zip Files To Single Folder  | zip ファイルを1つのフォルダに入れるかどうか。<br/>false の場合、zip ファイルごとにエンジンごとのフォルダが使用されます。                                                                                                     |
+|                             | Keep Binaries Folder                   | zip フォルダにバイナリフォルダを保存するかどうか。<br/>マーケットプレイスへ提出する場合はバイナリフォルダを含めないようにしてください。                                                                                                   |
+|                             | Keep .uplugin Properties               | UATから出力する際に削除された.upluginのプロパティを出力後も保持するかどうか。<br/>UATで削除するプロパティの例: IsBetaVersion, IsExperimentalVersion, EnabledByDefault, など。<br/>マーケットプレイスへの提出する場合はUATから出力されたものを使用してください。 |
+|                             | Append Engine Version To Zip File Name | 出力する zip ファイル名にエンジンバージョンを付与するかどうか（例: `PluginName1.0.zip` ではなく `PluginName1.0-UE5.9.zip`）。                                                                                   |
+|                             | Compression Level                      | ビルドしたプラグインをzipファイルに圧縮する際の圧縮率。                                                                                                                                              |
+| Cloud Storage Configuration | Auto Upload Zip Files                  | zip 作成の完了後に自動でクラウドストレージへアップロードするかどうか。                                                                                                                                       |
+|                             | Get Share URLs                         | アップロードした各ファイルの共有 URL を取得するかどうか。                                                                                                                                             |
+|                             | Conflict Behavior                      | クラウドストレージ上に同名ファイルが存在する場合の挙動（`Replace` / `Rename` / `Fail` / `Ignore`）。                                                                                                      |
+| Build Settings...           |                                        | PluginBuilderの設定を開きます。                                                                                                                                                     |
+| Cloud Storage Settings...   |                                        | クラウドストレージ（OneDrive 等）の設定を開きます。                                                                                                                                              |
 
 ![Packaging](https://user-images.githubusercontent.com/51815450/236683791-a3c05c65-f1de-4ef4-9a60-1652782e0d12.png)
 
@@ -86,7 +94,17 @@
 |              | Output Directory Path                                       | パッケージ化されたプラグインが出力されるディレクトリのパス。 　                                                               |
 | Misc         | Use Friendly Name                                           | プラグインの出力ファイル、エディタのメニューなどでプラグインの Friendly Name を使用するかどうか。                                       |
 |              | Show Only Logs From This Plugin When Package Process Starts | パッケージプロセスの開始時に、このプラグインのログカテゴリのみを表示するように出力ログフィルタを変更するかどうか。<br/>この機能は UE5.1 以降でのみ利用可能です。         |
-|              | Stop Packaging Process Immediately                          | パッケージ化中にキャンセルボタンが押されるとすぐにパッケージ化プロセスを停止するかどうか。<br/> !!注意!! プロセスを強制終了するため、UBT からエラーが発生する場合があります。 |
+|               | Stop Packaging Process Immediately                          | パッケージ化中にキャンセルボタンが押されるとすぐにパッケージ化プロセスを停止するかどうか。<br/> !!注意!! プロセスを強制終了するため、UBT からエラーが発生する場合があります。 |
+| Cloud Storage | Cloud Storage Provider                                      | パッケージ化したプラグインのアップロードに使用するクラウドストレージプロバイダー（`OneDrive`）。                                           |
+
+### OneDrive 設定
+
+| **カテゴリ**       | **項目**                 | **説明**                                                                           |
+|----------------|------------------------|----------------------------------------------------------------------------------|
+| Authentication | Client ID              | OneDrive 認証に使用する Azure AD アプリの Client ID。                                         |
+|                | Authentication Actions | OneDrive の OAuth2 認証を行うための Sign In / Sign Out ボタン。                                |
+|                | User Display Name      | サインイン中の Microsoft アカウントの表示名（読み取り専用）。                                             |
+| Upload         | Base Folder Path       | OneDrive 上のアップロード先ベースフォルダパス。空欄の場合はマイファイルの直下にアップロードされます。                           |
 
 ## インストール済のエンジンが表示されない場合
 
@@ -115,6 +133,13 @@ Fabで配布されるパッケージは [Fab Standard License (Fab EULA)](https:
 [themorfeus](https://github.com/themorfeus)
 
 ## 履歴
+
+- (2026/12/14) v2.0  
+  UE5.9に対応しました  
+  OneDrive クラウドストレージ連携機能を追加しました（ZIP ファイルの自動アップロード、共有 URL 取得、ファイル名衝突時の挙動設定）  
+  各工程を個別に実行できる Individual Steps サブメニュー（Build Plugin Only / Zip Plugin Only / Upload to Cloud）を追加し、Build Plugin を Run All Steps に名称変更しました  
+  パッケージ化中の進捗通知を改善しました（タスク種別ごとの進捗表示と実行中タスクの進捗率表示）  
+  パッケージ化処理後のエディタ終了時にクラッシュする不具合を修正しました
 
 - (2026/06/18) v1.9  
   UE5.8に対応しました  
