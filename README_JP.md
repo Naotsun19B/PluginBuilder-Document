@@ -121,7 +121,7 @@
 
 ソースコードはGitHubで[MITライセンス](https://ja.wikipedia.org/wiki/MIT_License)として公開しています。  
 Fabで配布されるパッケージは [Fab Standard License (Fab EULA)](https://www.fab.com/ja/eula) に基づいて提供されます。  
-特に明記がない限り、本リポジトリ内のドキュメントの著作権は © 2022-2026 Naotsun に帰属し、無断転載は禁止です。
+特に明記がない限り、本リポジトリ内のドキュメントの著作権は © 2022-2027 Naotsun に帰属し、無断転載は禁止です。
 
 ## 作者
 

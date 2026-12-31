@@ -121,7 +121,7 @@ Reinstalling the engine will fix this problem, but you can also fix it by using 
 
 Source code is available on GitHub under the [MIT License](https://en.wikipedia.org/wiki/MIT_License).  
 The package distributed on Fab is provided under the [Fab Standard License (Fab EULA)](https://www.fab.com/eula).  
-Unless explicitly stated otherwise, all documentation content in this repository is © 2022-2026 Naotsun. All rights reserved.
+Unless explicitly stated otherwise, all documentation content in this repository is © 2022-2027 Naotsun. All rights reserved.
 
 ## Author
 
